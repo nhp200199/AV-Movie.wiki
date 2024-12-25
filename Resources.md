@@ -7,7 +7,11 @@ https://developer.themoviedb.org/reference/intro/getting-started
 | Screen | Section | Endpoint | Note | PIC
 | --- | --- | --- | --- | ---
 | Start | Pick what you like | NA | BA |
-| Home | Pick what you like | NA | BA |
+| Home | Popular Movies | Movie Lists > Popular | PhucNguyen |
+| Home | Now Playing | Movie Lists > Now Playing | PhucNguyen |
+| Home | Top rated | Movie Lists > Top rated | PhucNguyen |
+| Home | Trending Movies | Trending > Movies | PhucNguyen |
+| Home | Trending TV | Trending > TV | PhucNguyen |
 | Movies | Pick what you like | NA | BA |
 | Series | Pick what you like | NA | BA |
 | Actors | Pick what you like | NA | BA |
