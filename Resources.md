@@ -13,7 +13,9 @@ https://developer.themoviedb.org/reference/intro/getting-started
 | Home | Trending Movies | Trending > Movies | PhucNguyen |
 | Home | Trending TV | Trending > TV | PhucNguyen |
 | Home | Genre | Genres > Movie List | PhucNguyen |
-| Movies | Pick what you like | NA | BA |
+| Movies | Detail | Movies > Details | PN |
+| Movies | More like this | Movies > Recommendations | PN |
+| Movies | Trailers | Movies > Videos | PN |
 | Series | Pick what you like | NA | BA |
 | Actors | Pick what you like | NA | BA |
 | Player | Pick what you like | NA | BA |
