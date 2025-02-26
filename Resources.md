@@ -17,7 +17,9 @@ https://developer.themoviedb.org/reference/intro/getting-started
 | Movies | More like this | Movies > Recommendations | PN |
 | Movies | Trailers | Movies > Videos | PN |
 | Series | Pick what you like | NA | BA |
-| Actors | Pick what you like | NA | BA |
+| Actors | Biography | People > Details | BA |
+| Actors | Biography | People > Images | BA |
+| Actors | Film | People > Combined Credits | BA |
 | Player | Pick what you like | NA | BA |
 | Favorite | Pick what you like | NA | BA |
 | TV | Pick what you like | NA | BA |
